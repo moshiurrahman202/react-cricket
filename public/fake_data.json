@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Shakib Al Hasan",
+    "country": "Bangladesh",
+    "type": "All-Rounder",
+    "price": 120000,
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Virat Kohli",
+    "country": "India",
+    "type": "Batsman",
+    "price": 150000,
+    "img": "https://blog.playo.co/wp-content/uploads/2016/03/Virat-Kohli.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Babar Azam",
+    "country": "Pakistan",
+    "type": "Batsman",
+    "price": 140000,
+    "img": "https://cdn.siasat.com/wp-content/uploads/2021/11/Babar-Azam-780x470.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Kane Williamson",
+    "country": "New Zealand",
+    "type": "Batsman",
+    "price": 135000,
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/kane-Williamson-780x470.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Steve Smith",
+    "country": "Australia",
+    "type": "Batsman",
+    "price": 138000,
+    "img": "https://media.crictracker.com/web/large/media/attachments/1749652206541_Steve-Smith.webp"
+  },
+  {
+    "id": 6,
+    "name": "Jos Buttler",
+    "country": "England",
+    "type": "Wicket-Keeper",
+    "price": 125000,
+    "img": "https://caughtatpoint.com/wp-content/uploads/2019/05/buttler.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Rashid Khan",
+    "country": "Afghanistan",
+    "type": "Bowler",
+    "price": 110000,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Rashid_Khan_portrait.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Trent Boult",
+    "country": "New Zealand",
+    "type": "Bowler",
+    "price": 105000,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/2/22/Trent_Boult_portrait.jpg"
+  },
+  {
+    "id": 9,
+    "name": "David Warner",
+    "country": "Australia",
+    "type": "Batsman",
+    "price": 130000,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3a/David_Warner_portrait.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Ben Stokes",
+    "country": "England",
+    "type": "All-Rounder",
+    "price": 145000,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ben_Stokes_portrait.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Mushfiqur Rahim",
+    "country": "Bangladesh",
+    "type": "Wicket-Keeper",
+    "price": 95000,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mushfiqur_Rahim_portrait.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Shaheen Afridi",
+    "country": "Pakistan",
+    "type": "Bowler",
+    "price": 115000,
+    "img": "https://upload.wikimedia.org/wikipedia/commons/8/87/Shaheen_Afridi_portrait.jpg"
+  }
+]
