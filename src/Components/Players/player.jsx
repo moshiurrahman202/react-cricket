@@ -1,7 +1,7 @@
 import { IoMdContact } from "react-icons/io";
 import { IoIosFlag } from "react-icons/io";
 
-const Player = ({player}) => {
+const Player = ({player,handles_players}) => {
     const {name, img, price, type, country} = player
     return (
         <div className="p-2 m-2 border-gray-300 border rounded-xl space-y-3">
@@ -14,7 +14,7 @@ const Player = ({player}) => {
             <hr />
             <div className="flex items-center justify-between">
                 <p>Price: {price} tk</p>
-                <button  className="p-1 border border-gray-300 rounded-md">Choose Player</button>
+                <button onClick={() => handles_players(player)}  className="p-1 border border-gray-300 rounded-md">Choose Player</button>
             </div>
             
         </div>

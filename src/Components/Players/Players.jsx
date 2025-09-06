@@ -1,17 +1,9 @@
 
 import Player from "./player";
 
-const Players = ({players}) => {
+const Players = ({players, handles_players}) => {
 
-    // console.log(players);
-    // const checkarr = id => players.some(num => num.id === id)
-    // if(!checkarr(50)){
-    //     console.log("not this items");
-        
-    // }else{
-    //     console.log("has this items");
-        
-    // }
+    
     
 
     return (
@@ -24,7 +16,7 @@ const Players = ({players}) => {
                 </div>
             </div>
            <div className="grid grid-cols-3 gap-4">
-             {players.map(player => <Player key={player.id} player={player}></Player>)}
+             {players.map(player => <Player handles_players={handles_players} key={player.id} player={player}></Player>)}
              
            </div>
             
