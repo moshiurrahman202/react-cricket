@@ -1,15 +1,17 @@
-import { useEffect, useState } from "react";
+
 import Player from "./player";
 
-const Players = () => {
-    const [players, setPlayers] = useState([])
-    useEffect(() => {
-        fetch("fake_data.json")
-        .then(res => res.json())
-        .then(data => setPlayers(data)
-        )
-    },[])
-    console.log(players);
+const Players = ({players}) => {
+
+    // console.log(players);
+    // const checkarr = id => players.some(num => num.id === id)
+    // if(!checkarr(50)){
+    //     console.log("not this items");
+        
+    // }else{
+    //     console.log("has this items");
+        
+    // }
     
 
     return (
@@ -23,6 +25,7 @@ const Players = () => {
             </div>
            <div className="grid grid-cols-3 gap-4">
              {players.map(player => <Player key={player.id} player={player}></Player>)}
+             
            </div>
             
         </div>
