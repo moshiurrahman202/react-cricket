@@ -1,8 +1,9 @@
 import './App.css'
+import { useState, useEffect } from 'react'
 import Header from './Components/Header'
 import Banner from './Components/Banner'
 import Players from './Components/Players/Players'
-import { useState, useEffect } from 'react'
+
 
 function App() {
   const [coin, setCoin] = useState(0)
@@ -17,11 +18,12 @@ function App() {
   const handlecoinincriment =() => {
     setCoin(coin + 1000000)
   }
+
   // s_players state control
   const handles_players = (item) => {
     const chekid = s_players.some(r => r.id === item.id)
     // const checkprice = 
-    if(!chekid && coin >= item.price){
+    if(!chekid && coin >= item.price && s_players.length <= 5){
       setS_palyers([...s_players, item])
       console.log("this is new state: ",s_players);
       
@@ -53,7 +55,7 @@ function App() {
     <>
       <Header coin={coin}></Header>
       <Banner handlecoinincriment={handlecoinincriment}></Banner>
-      <Players players={players} handles_players={handles_players}></Players>
+      <Players s_players={s_players} players={players} handles_players={handles_players}></Players>
     </>
   )
 }
