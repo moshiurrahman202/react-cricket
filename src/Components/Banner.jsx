@@ -11,7 +11,7 @@ const Banner = ({handlecoinincriment}) => {
                     <img  src={banner_logo} alt="This is banner logo" />
                 <h1 className=" text-2xl text-white">Assemble Your Ultimate Dream 11 Cricket Team</h1>
                 <p className=" text-base text-amber-50">Beyond Boundaries Beyond Limits</p>
-                <button onClick={handlecoinincriment} className=" text-sm bg-yellow-200 p-2 border-2 border-amber-600 rounded-md">Claim Free Credit</button>
+                <button onClick={handlecoinincriment} className=" text-sm font-semibold bg-yellow-200 p-2 border-2 border-amber-600 rounded-md">Claim Free Credit</button>
             </div>
             
         </div>
