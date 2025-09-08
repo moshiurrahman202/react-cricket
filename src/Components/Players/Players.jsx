@@ -4,7 +4,7 @@ import Selected from "./Selected";
 // import Selected from "../Selected";
 import Subscribe from "../Subscribe";
 
-const Players = ({players, handles_players,s_players}) => {
+const Players = ({players, handles_players, s_players, deleteandupdate}) => {
     const [active, setActive] = useState("available")
 
     // "grid grid-cols-3 gap-4"
@@ -21,7 +21,7 @@ const Players = ({players, handles_players,s_players}) => {
                 </div>
             </div>
            <div className={active === "available"? "grid grid-cols-3 gap-4 transition-all duration-300 ease-in-out pb-40" : "flex flex-col transition-all duration-300 ease-in-out"}>
-            {active === "selected" && s_players.map(s_player => <Selected key={s_player.id} s_player={s_player}></Selected>)}
+            {active === "selected" && s_players.map(s_player => <Selected deleteandupdate={deleteandupdate} key={s_player.id} s_player={s_player}></Selected>)}
              {active === "available" && players.map(player => <Player handles_players={handles_players} key={player.id} player={player}></Player>)}
              
            </div>

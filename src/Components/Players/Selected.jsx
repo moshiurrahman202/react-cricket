@@ -1,7 +1,7 @@
 import { MdDeleteOutline } from "react-icons/md";
 
-const Selected = ({s_player}) => {
-    console.log(s_player);
+const Selected = ({s_player, deleteandupdate}) => {
+    // console.log(s_player);
     const {name, type, id, img} = s_player
     return (
         <div className="flex items-center justify-between p-2 m-2">
@@ -13,7 +13,7 @@ const Selected = ({s_player}) => {
                 <p>{type}</p>
             </div>
             </div>
-            <button id={id} className="text-red-500"><MdDeleteOutline /></button>
+            <button onClick={() => deleteandupdate(id)} className="text-red-500"><MdDeleteOutline /></button>
         </div>
     );
 };

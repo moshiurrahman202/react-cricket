@@ -4,7 +4,7 @@ import Header from './Components/Header'
 import Banner from './Components/Banner'
 import Players from './Components/Players/Players'
 import Footer from './Components/Footer'
-
+import {toast, ToastContainer } from 'react-toastify';
 function App() {
   const [coin, setCoin] = useState(0)
   const [players, setPlayers] = useState([])
@@ -16,7 +16,9 @@ function App() {
         )
     },[])
   const handlecoinincriment =() => {
-    setCoin(coin + 1000000)
+    const newcoin = coin + 1000000
+    setCoin(newcoin)
+    toast.success(`Claim Successful ${newcoin} Coin! 🎉`)
   }
 
   // s_players state control
@@ -24,39 +26,32 @@ function App() {
     const chekid = s_players.some(r => r.id === item.id)
     // const checkprice = 
     if(!chekid && coin >= item.price && s_players.length <= 5){
+      const newcoin = coin - item.price
+      setCoin(newcoin)
       setS_palyers([...s_players, item])
-      console.log("this is new state: ",s_players);
-      
+      toast.success(`Successful your are choose ${item.name} remaining coin ${newcoin} Coin! 🎉`)
+
+      // console.log("this is new state: ",s_players);      
     }else{
-      console.log("not fund");
+      // console.log("not fund");
+      toast.warning("Condition are not fulfil ❌")
       
     }
-
-
   }
-  // const handlepurvhaseableornot =  price => {
-  //   if(price <= coin){
-  //     console.log("big coin", "price: ", price, "coin: ", coin );
-  //   }
-  //   return console.log("not big coin", "price: ", price, "coin: ", coin );
-    
-  // }
-  // console.log(players);
-    // const checkarr = id => players.some(num => num.id === id)
-    // if(!checkarr(50)){
-    //     console.log("not this items");
-        
-    // }else{
-    //     console.log("has this items");
-        
-    // }
+  const deleteandupdate = id => {
+    // console.log("current list", s_players);
+    const remaininglist = s_players.filter(item => item.id !== id)
+    setS_palyers(remaininglist)
+    // console.log("remaining data",remaininglist);
+  }
 
   return (
     <>
       <Header coin={coin}></Header>
       <Banner handlecoinincriment={handlecoinincriment}></Banner>
-      <Players s_players={s_players} players={players} handles_players={handles_players}></Players>
+      <Players deleteandupdate={deleteandupdate} s_players={s_players} players={players} handles_players={handles_players}></Players>
       <Footer></Footer>
+      <ToastContainer position="top-left"/>
     </>
   )
 }
