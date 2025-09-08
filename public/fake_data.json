@@ -13,7 +13,7 @@
     "country": "India",
     "type": "Batsman",
     "price": 150000,
-    "img": "https://blog.playo.co/wp-content/uploads/2016/03/Virat-Kohli.jpeg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "country": "Pakistan",
     "type": "Batsman",
     "price": 140000,
-    "img": "https://cdn.siasat.com/wp-content/uploads/2021/11/Babar-Azam-780x470.jpg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "country": "New Zealand",
     "type": "Batsman",
     "price": 135000,
-    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/kane-Williamson-780x470.jpg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "country": "Australia",
     "type": "Batsman",
     "price": 138000,
-    "img": "https://media.crictracker.com/web/large/media/attachments/1749652206541_Steve-Smith.webp"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 6,
@@ -45,7 +45,7 @@
     "country": "England",
     "type": "Wicket-Keeper",
     "price": 125000,
-    "img": "https://caughtatpoint.com/wp-content/uploads/2019/05/buttler.jpg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 7,
@@ -53,7 +53,7 @@
     "country": "Afghanistan",
     "type": "Bowler",
     "price": 110000,
-    "img": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Rashid_Khan_portrait.jpg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 8,
@@ -61,7 +61,7 @@
     "country": "New Zealand",
     "type": "Bowler",
     "price": 105000,
-    "img": "https://upload.wikimedia.org/wikipedia/commons/2/22/Trent_Boult_portrait.jpg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 9,
@@ -69,7 +69,7 @@
     "country": "Australia",
     "type": "Batsman",
     "price": 130000,
-    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3a/David_Warner_portrait.jpg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 10,
@@ -77,7 +77,7 @@
     "country": "England",
     "type": "All-Rounder",
     "price": 145000,
-    "img": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Ben_Stokes_portrait.jpg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 11,
@@ -85,7 +85,7 @@
     "country": "Bangladesh",
     "type": "Wicket-Keeper",
     "price": 95000,
-    "img": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Mushfiqur_Rahim_portrait.jpg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   },
   {
     "id": 12,
@@ -93,6 +93,6 @@
     "country": "Pakistan",
     "type": "Bowler",
     "price": 115000,
-    "img": "https://upload.wikimedia.org/wikipedia/commons/8/87/Shaheen_Afridi_portrait.jpg"
+    "img": "https://cdn.siasat.com/wp-content/uploads/2023/09/Shakib-Al-Hasan-780x470.jpg"
   }
 ]
