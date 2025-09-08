@@ -1,4 +1,4 @@
-
+import { MdDeleteOutline } from "react-icons/md";
 
 const Selected = ({s_player}) => {
     console.log(s_player);
@@ -13,7 +13,7 @@ const Selected = ({s_player}) => {
                 <p>{type}</p>
             </div>
             </div>
-            <button id={id} className="text-red-500">delete</button>
+            <button id={id} className="text-red-500"><MdDeleteOutline /></button>
         </div>
     );
 };
