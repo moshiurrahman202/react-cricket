@@ -1,11 +1,12 @@
-import './App.css'
 import { useState, useEffect } from 'react'
 import Header from './Components/Header'
 import Banner from './Components/Banner'
 import Players from './Components/Players/Players'
 import Footer from './Components/Footer'
 import {toast, ToastContainer } from 'react-toastify';
+
 function App() {
+  document.title = "My Cricket App 🏏"; 
   const [coin, setCoin] = useState(0)
   const [players, setPlayers] = useState([])
   const [s_players, setS_palyers] = useState([])
